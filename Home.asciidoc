@@ -90,3 +90,7 @@ Solution to Exercise 5
 image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/%C3%9Cbungsblatt%201/Aufgabe%205%20Blatt%201.png[A]
 
 # Solutions of Sheet 2
+
+Solution of Exercise 7
+
+image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/Aufgabe%207/Aufgabe%207.png[Exercise 7]
