@@ -3,6 +3,9 @@ Welcome to the wiki of the Friday group 32!
 Members are Marco Eberle, Tan Cetinkaya and Luka Juric.
 
 # Solutions
+
+[[https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemis%20Aufgaben/Artemis%20Aufgabe%201.png]]
+
 https://github.com/sweIhm-ws2018-19/skillproject-fr-32/tree/master/UML/Aufgabe%204[Aufgabe 4]
 
 https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/Aufgabe%205/Aufgabe%205.pdf[Aufgabe 5]
