@@ -103,6 +103,7 @@ Solution of Exercise 4
 
 image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/%C3%9Cbungsblatt%202/Aufgabe%204/loesung.PNG[Exercise 4]
 
+
 Solution of Exercise 7
 
 image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/Aufgabe%207/Aufgabe%207.png[Exercise 7]
