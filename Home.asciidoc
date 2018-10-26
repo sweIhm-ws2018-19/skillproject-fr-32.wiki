@@ -8,6 +8,14 @@ Solution to Exercise 1
 
 image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemis%20Aufgaben/Artemis%20Aufgabe%201.png[Exercise 1]
 
+Solution to Exercise 2
+
+image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemis%20Aufgaben/Artemis%20Aufgabe%202.png[Exercise 2]
+
+Solution to Exercise 3
+
+image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/%C3%9Cbungsblatt%201/Aufgabe%203%20Blatt%201.PNG[Exercise 3]
+
 Solution to Exercise 4
 
 https://github.com/sweIhm-ws2018-19/skillproject-fr-32/tree/master/UML/Aufgabe%204[GitHub Code Directory]
