@@ -10,12 +10,14 @@ image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemi
 
 Solution to Exercise 4
 
+Adresse.java
 ```java
-class a
-{
-private String a;
+public class Adresse{
+	private String strasse;
+	private int hausnummer;
+	private String plz;
+	private String ort;
 }
-
 ```
 
 https://github.com/sweIhm-ws2018-19/skillproject-fr-32/tree/master/UML/Aufgabe%204[Aufgabe 4]
