@@ -12,11 +12,66 @@ Solution to Exercise 4
 
 Adresse.java
 ```java
-public class Adresse{
+public class Adresse {
 	private String strasse;
 	private int hausnummer;
 	private String plz;
 	private String ort;
+}
+```
+
+Geschäftskunde.java
+```java
+public class Geschäftskunde {
+	private String firmenname;
+	private Adresse domizilAdresse;
+}
+```
+
+Konto.java
+```java
+public class Konto {
+
+	private String bezeichnung;
+	private Kunde[] zeichnungsberechtigter;
+	
+	public GeldBetrag saldo(){
+		return GeldBetrag;
+	}
+
+	public Konto(Kunde Hauptzeichnungsberechtigter)
+	{
+		zeichnungsberechtigter[0] = Hauptzeichnungsberechtigter; //Hauptbesitzer vom Konto da gelten muss 1..*
+
+	}
+	
+	public void einzahlen(GeldBetrag betrag){
+	
+	}
+	
+}
+```
+
+Kunde.java
+```java
+public abstract class Kunde {
+	
+	private Konto[] konto;
+
+	public Kunde(Konto Hauptkonto)
+	{
+		konto[0] = Hauptkonto; //Hauptkonto da gelten muss 1..*
+	}
+	
+}
+```
+
+Privatkunde.java
+```java
+public class Privatkunde extends Kunde {
+	private String vorname;
+	private String nachname;
+	private Adresse postAdresse;
 }
 ```
 
