@@ -9,7 +9,7 @@ Solution to Exercise 1
 image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemis%20Aufgaben/Artemis%20Aufgabe%201.png[Exercise 1]
 
 Solution to Exercise 4
-
+https://github.com/sweIhm-ws2018-19/skillproject-fr-32/tree/master/UML/Aufgabe%204[GitHub Code Directory]
 Adresse.java
 ```java
 public class Adresse {
@@ -74,7 +74,5 @@ public class Privatkunde extends Kunde {
 	private Adresse postAdresse;
 }
 ```
-
-https://github.com/sweIhm-ws2018-19/skillproject-fr-32/tree/master/UML/Aufgabe%204[Aufgabe 4]
 
 https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/Aufgabe%205/Aufgabe%205.pdf[Aufgabe 5]
