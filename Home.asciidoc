@@ -94,7 +94,7 @@ image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/%C
 
 Solution of Exercise 1
 
-image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/%C3%9Cbungsblatt%202/Aufgabe%201/loesung.PNG[Exercise 1]
+image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/UML/%C3%9Cbungsblatt%202/Aufgabe%201/Aufgabe%201.png[Exercise 1]
 
 
 Solution of Exercise 3
