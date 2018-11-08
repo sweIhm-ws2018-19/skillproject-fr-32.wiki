@@ -6,7 +6,7 @@ Members are Marco Eberle, Tan Cetinkaya and Luka Juric.
 
 Solution to Exercise 1
 
-image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemis%20Aufgaben/Artemis%20Aufgabe%201.png[Exercise 1]
+image::https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Artemis%20Aufgaben/Artemis%20Aufgabe%201.png [Exercise 1]
 
 Solution to Exercise 2
 
