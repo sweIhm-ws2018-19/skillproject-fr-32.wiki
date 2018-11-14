@@ -4,7 +4,8 @@
 ## Der Gedanke
 Lustiger Zeitvertreib für Groß und Klein beim spannenden Filmzitate raten. 
 Ob bei der langen Autofahrt oder an einem verregneten Nachmittag.
-Zeige dein Können im Singleplayer-Modus oder spiele gegen deine besten Freunde um den High-Score!
+Zeige dein Können im Singleplayer-Modus oder spiele gegen deine besten Freunde.
+Errate die richtigen Zitate und arbeite dich den Highscore hinauf!
 
 
 **Zielgruppe:** Familien, Kinder, Junggebliebene
