@@ -1,1 +1,22 @@
-Welcome to the skillproject-fr-32 wiki!
+# Magisches Zitate Raten&#8482;
+**Reise mit deinen liebsten Helden!** 
+
+## Der Gedanke
+Lustiger Zeitvertreib für Groß und Klein beim spannenden Filmzitate raten. 
+Ob bei der langen Autofahrt oder an einem verregneten Nachmittag.
+Zeige dein Können im Singleplayer-Modus oder spiele gegen deine besten Freunde um den High-Score!
+
+
+**Zielgruppe:** Familien, Kinder, Junggebliebene
+
+## Funktionen 
+
+* Auswahl zwischen einem oder zwei Spieler
+* Auswahl zwischen drei Schwierigkeitsgraden
+* Highscore-Funktion
+
+
+
+
+
+
