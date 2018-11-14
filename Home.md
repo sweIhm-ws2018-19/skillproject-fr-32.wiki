@@ -1,6 +1,7 @@
 # Magisches Zitate Raten&#8482;
 **Reise mit deinen liebsten Helden!** 
 
+![](https://vignette.wikia.nocookie.net/disney/images/f/f7/Tinker_Bell_and_the_gang.jpg/revision/latest?cb=20150521005252)
 ## Der Gedanke
 Lustiger Zeitvertreib für Groß und Klein beim spannenden Filmzitate raten. 
 Ob bei der langen Autofahrt oder an einem verregneten Nachmittag.
