@@ -17,6 +17,8 @@ Errate die richtigen Zitate und arbeite dich den Highscore hinauf!
 * Auswahl zwischen drei Schwierigkeitsgraden
 * Highscore-Funktion
 
+## Business Logik
+Ein spaßiger Zeitvertreib beim Autofahren. Aufgrund der verschiedenen Schwierigkeitsgrade erreicht die Anwendung viele Ziel- und Altersgruppen. Durch die Verwendung von Voice wird zudem das Handyverbot beim Autofahren umgangen.
 ## Prototyp
 
 [Storyline](https://app.invocable.com/shared/projects/2f5244b0800b52cb0231f75fa062edd2806275ca)
