@@ -15,6 +15,7 @@ Errate die richtigen Zitate und arbeite dich den Highscore hinauf!
 
 * Auswahl zwischen einem oder zwei Spieler
 * Auswahl zwischen drei Schwierigkeitsgraden
+* High-Score Funktion
 
 ## Business Logik
 Ein spaßiger Zeitvertreib beim Autofahren. Aufgrund der verschiedenen Schwierigkeitsgrade erreicht die Anwendung viele Ziel- und Altersgruppen. Durch die Verwendung von Voice wird zudem das Handyverbot beim Autofahren umgangen.
