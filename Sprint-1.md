@@ -12,7 +12,9 @@
 
 ## Ziel des Sprint 1
 
-Der Nutzer kann den Skill starten, die Spieleranzahl festlegen, den Schwierigkeitsgrad bestimmen und die Regeln erklärt bekommen. Zu guter letzt hat er natürlich auch die Möglichkeit, das Spiel zu beenden. 
+Der Nutzer kann den Skill starten und wird von Alexa begrüßt. Anschließend frägt Alexa den User, wie viele Spieler mitspielen. Wir definieren eine maximale Anzahl an Spielern von zwei. Anschließend realisieren wir, dass Alexa den/die User auffordert, den Schwierigkeitsgrad zu bestimmen. Zur Auswahl wird es geben: Leicht, mittel und schwer. Es gibt auch die Möglichkeit zu Anfang Alexa mit den Stichwort "Hilfe" mitzuteilen, dass man die Spielidee noch ein Mal zu hören bekommt. Der letzte Punkt in unserem Sprintziel ist es noch, den Skill mit dem Stichwort "Stop" zu jeder Zeit zu beenden.
+
+Anschließend setzen wir uns mit der Realisierung der Datenbank auseinander, um später die Implementierung recht einfach zu halten.
 
 ## Folgende Ziele für den Sprint 2
 
