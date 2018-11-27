@@ -1,1 +1,1 @@
-![Anwedungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Anwendungsfalldiagramm/Anwedungsfalldiagramm.png)
+![Anwedungsfalldiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Anwendungsfalldiagramm/Anwendungsfalldiagramm.png)
