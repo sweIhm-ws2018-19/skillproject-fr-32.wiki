@@ -4,6 +4,8 @@
 
 [Set player number](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/issues/30)
 
+[Help](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/issues/41)
+
 [End game](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/issues/26)
 
 ## Ziel des Sprint 1
