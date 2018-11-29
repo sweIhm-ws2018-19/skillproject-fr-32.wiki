@@ -17,7 +17,7 @@ Anschließend setzen wir uns mit der Realisierung der Datenbank auseinander, um 
 
 ## Folgende Ziele für den Sprint 2
 
-Der Nutzer beantwortet die Quizfragen und Alexa wertet aus, ob die Antwort richtig oder falsch ist. Weiteres ist die Möglichkeit um den High-Score abzufragen.
+Der Nutzer beantwortet die Quizfrage und Alexa wertet aus, ob die Antwort richtig oder falsch ist. Weitere Möglichkeit wird es sein, den High-Score abzufragen.
 
 
 ## Joke of the Sprint
