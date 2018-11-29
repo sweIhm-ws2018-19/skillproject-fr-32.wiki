@@ -10,6 +10,8 @@ Sprint 0:
 
 Sprint 1: 
 
+[Sprint 1 Wiki](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-1)
+
 [UML-Klassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Klassendiagramm/UML-Klassendiagramm.png)
 
 [Sprint-Ziel 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-1)
