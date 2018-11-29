@@ -9,7 +9,8 @@ Sprint 0:
 [Fachklassenmodell](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Fachklassenmodell)
 
 Sprint 1: 
-[Klassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Klassendiagramm/UML-Klassendiagramm.png)
+
+[UML-Klassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Klassendiagramm/UML-Klassendiagramm.png)
 
 [Sprint-Ziel 1](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-1)
 
