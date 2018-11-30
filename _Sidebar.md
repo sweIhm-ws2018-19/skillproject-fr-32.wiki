@@ -18,6 +18,6 @@ Sprint 1:
 
 Sprint 2:
 
-[Sprint 2 Wiki](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-2)
+[Sprint-2 Ziel](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-2)
 
 [Sprint-Backlog](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/projects/3)
