@@ -12,15 +12,15 @@
 
 ## Ziel des Sprint 2
 
-Der Nutzer kann den Skill starten und wird von Alexa begrüßt. Anschließend frägt Alexa den User, wie viele Spieler mitspielen. Wir definieren eine maximale Anzahl an Spielern von zwei. Es gibt auch die Möglichkeit zu Anfang Alexa mit dem Stichwort "Hilfe" mitzuteilen, dass man die Spielidee noch ein Mal hören möchte. 
-Ein weiteres Ziel ist es, das Quiz vollständig zu durchlaufen und das unterschiedliche Fragen generiert werden können. Es gehört nicht das richtige beantworten der Fragen dazu. Der letzte Punkt in unserem Sprintziel ist es noch, den Skill mit dem Stichwort "Stop" zu jeder Zeit zu beenden.
 
-Anschließend setzen wir uns mit der Realisierung der Datenbank auseinander, um später die Implementierung recht einfach zu halten.
+Der Nutzer bekommt am Ende des Spiels seinen High-Score gesagt. Da es nur 2 Spieler gibt, wird der High-Score beim Beenden des Spiels gelöscht. Die Punkte werden jedoch bei mehrmaligem Spielen - ohne den Skill zu beenden - zum letzten Punktestand hinzugefügt.
 
-## Folgende Ziele für den Sprint 2
+Nach der Festlegung ob ein oder zwei Spieler spielen, wird der User gefragt, welche Schwierigkeitsstufe er spielen möchte. Es gibt zur Auswahl: Leicht, Mittel und Schwer. Anhand dieser Schwierigkeitsstufe werden andere Fragen aus unserer Datenbank gewählt.
 
-Der Nutzer beantwortet die Quizfrage und Alexa wertet aus, ob die Antwort richtig oder falsch ist. Weitere Möglichkeit wird es sein, den High-Score abzufragen.
+Anschließend zur Festlegung des Schwierigkeitsgrades hat der User die Möglichkeit vor Beginn des Spiels, die Regeln erklärt zu bekommen. Darauf startet dann das Quiz.
+
+Der User muss beim Quiz aus dem genannten Zitat den richtigen Film nennen. Es gibt für jedes Zitat drei Antwortmöglichkeit zur Auswahl. 
 
 
 ## Joke of the Sprint
-![](https://media.makeameme.org/created/scrum-scrum-everywhere.jpg)
+![](http://i.imgur.com/3nqN7RB.jpg)
