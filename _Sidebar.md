@@ -27,3 +27,5 @@ Sprint 2:
 Sprint 3:
 
 [Sprint-Ziel 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-3)
+
+[UML-Klassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Klassendiagramm/UML-Klassendiagramm.jpg)
