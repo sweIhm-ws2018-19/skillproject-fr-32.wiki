@@ -22,8 +22,6 @@ Sprint 2:
 
 [Sprint-Backlog](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/projects/3)
 
-[UML-Klassendiagramm](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/blob/master/Filmzitate/Klassendiagramm/UML-Klassendiagramm.jpg)
-
 [Release](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/releases/tag/v1.0-beta)
 
 Sprint 3:
