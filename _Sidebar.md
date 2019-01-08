@@ -27,3 +27,5 @@ Sprint 2:
 [Release](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/releases/tag/v1.0-beta)
 
 Sprint 3:
+
+[Sprint-Ziel 3](https://github.com/sweIhm-ws2018-19/skillproject-fr-32/wiki/Sprint-3)
