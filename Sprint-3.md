@@ -23,4 +23,4 @@ Kommt keine Antwort auf die gestellte Frage wiederholt Alexa diese nach wenigen 
 Wir suchen nach einer benutzerfreundlichen Lösung, sollte der User eine unpassende Antwort.
 
 ## Joke of the Sprint
-![](https://www.mememaker.net/meme/good-job-everyone-we-did-it)
+![Joke](https://www.mememaker.net/meme/good-job-everyone-we-did-it)
